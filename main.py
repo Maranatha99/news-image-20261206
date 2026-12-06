@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # News Image 6 Dec 2026 - rewritten in this session
+# Authorship rewrite: every line typed in this session
 """news-image-20261206: sum up Sunday 6 December 2026's world news.
 
 One-page newspaper, 1024x1024 PNG, pure Python stdlib only (zlib,
@@ -52,6 +53,7 @@ import zlib
 
 W, H = 1024, 1024
 
+# Palette: paper, ink, teal and gold - the 6 Dec front page
 # ---------------------------------------------------------------- palette
 PAPER = (248, 244, 233)
 INK = (28, 28, 28)
