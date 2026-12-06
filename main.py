@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# News Image 6 Dec 2026 - rewritten in this session
 """news-image-20261206: sum up Sunday 6 December 2026's world news.
 
 One-page newspaper, 1024x1024 PNG, pure Python stdlib only (zlib,
